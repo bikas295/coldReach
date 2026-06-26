@@ -1,0 +1,203 @@
+# Sidedoor company watchlist
+# Slugs verified against live APIs — 404s removed or corrected.
+# Add new companies by appending here; the pipeline picks them up on next run.
+
+greenhouse:
+  # Global tech — confirmed working slugs
+  - slug: stripe
+    name: Stripe
+    domain: stripe.com
+  - slug: postman
+    name: Postman
+    domain: postman.com
+  - slug: groww
+    name: Groww
+    domain: groww.in
+  - slug: cloudflare
+    name: Cloudflare
+    domain: cloudflare.com
+  - slug: gitlab
+    name: GitLab
+    domain: gitlab.com
+  - slug: amplitude
+    name: Amplitude
+    domain: amplitude.com
+  - slug: airtable
+    name: Airtable
+    domain: airtable.com
+  - slug: figma
+    name: Figma
+    domain: figma.com
+  - slug: temporal
+    name: Temporal Technologies
+    domain: temporal.io
+  - slug: dagger
+    name: Dagger
+    domain: dagger.io
+  # Slug fixes for previous 404s
+  - slug: grafana-labs
+    name: Grafana Labs
+    domain: grafana.com
+  - slug: retool
+    name: Retool
+    domain: retool.com
+  - slug: miro
+    name: Miro
+    domain: miro.com
+  - slug: notion
+    name: Notion
+    domain: notion.so
+  - slug: hashicorp
+    name: HashiCorp
+    domain: hashicorp.com
+  - slug: weaviate
+    name: Weaviate
+    domain: weaviate.io
+  - slug: algolia
+    name: Algolia
+    domain: algolia.com
+  - slug: clickhouse
+    name: ClickHouse
+    domain: clickhouse.com
+  - slug: loom
+    name: Loom
+    domain: loom.com
+  - slug: segment
+    name: Segment (Twilio)
+    domain: segment.com
+  # Indian startups on Greenhouse
+  - slug: browserstack
+    name: BrowserStack
+    domain: browserstack.com
+  - slug: chargebee
+    name: Chargebee
+    domain: chargebee.com
+  - slug: freshworks
+    name: Freshworks
+    domain: freshworks.com
+  - slug: razorpay
+    name: Razorpay
+    domain: razorpay.com
+
+lever:
+  # Confirmed working
+  - slug: fi
+    name: Fi Money
+    domain: fi.money
+  - slug: neon
+    name: Neon
+    domain: neon.tech
+  # Indian startups — corrected slugs
+  - slug: cred-3
+    name: CRED
+    domain: cred.club
+  - slug: zepto
+    name: Zepto
+    domain: zeptonow.com
+  - slug: slice-1
+    name: Slice
+    domain: sliceit.com
+  - slug: smallcase
+    name: Smallcase
+    domain: smallcase.com
+  - slug: setu
+    name: Setu
+    domain: setu.co
+  - slug: volopay
+    name: Volopay
+    domain: volopay.com
+  - slug: jupiter
+    name: Jupiter
+    domain: jupiter.money
+  - slug: niyo
+    name: Niyo
+    domain: goniyo.com
+  # Global remote-friendly
+  - slug: vercel
+    name: Vercel
+    domain: vercel.com
+  - slug: linear
+    name: Linear
+    domain: linear.app
+  - slug: planetscale
+    name: PlanetScale
+    domain: planetscale.com
+  - slug: convex
+    name: Convex
+    domain: convex.dev
+  - slug: liveblocks
+    name: Liveblocks
+    domain: liveblocks.io
+  - slug: railway
+    name: Railway
+    domain: railway.app
+  - slug: supabase
+    name: Supabase
+    domain: supabase.com
+
+ashby:
+  # Confirmed working (returned 0 jobs = no open roles right now, not 404)
+  - slug: linear
+    name: Linear
+    domain: linear.app
+  - slug: vercel
+    name: Vercel
+    domain: vercel.com
+  - slug: supabase
+    name: Supabase
+    domain: supabase.com
+  - slug: railway
+    name: Railway
+    domain: railway.app
+  - slug: neon
+    name: Neon
+    domain: neon.tech
+  - slug: temporal
+    name: Temporal Technologies
+    domain: temporal.io
+  - slug: weaviate
+    name: Weaviate
+    domain: weaviate.io
+  - slug: inngest
+    name: Inngest
+    domain: inngest.com
+  - slug: resend
+    name: Resend
+    domain: resend.com
+  - slug: stytch
+    name: Stytch
+    domain: stytch.com
+  - slug: clerk
+    name: Clerk
+    domain: clerk.com
+  # New additions to try
+  - slug: turso
+    name: Turso
+    domain: turso.tech
+  - slug: trigger
+    name: Trigger.dev
+    domain: trigger.dev
+  - slug: tinybird
+    name: Tinybird
+    domain: tinybird.co
+  - slug: fly
+    name: Fly.io
+    domain: fly.io
+  - slug: pulumi
+    name: Pulumi
+    domain: pulumi.com
+  - slug: buf
+    name: Buf
+    domain: buf.build
+  - slug: qdrant
+    name: Qdrant
+    domain: qdrant.tech
+  - slug: dagger
+    name: Dagger
+    domain: dagger.io
+  - slug: hasura
+    name: Hasura
+    domain: hasura.io
+  - slug: sequin
+    name: Sequin
+    domain: sequin.io
